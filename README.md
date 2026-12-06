@@ -22,5 +22,5 @@ python3 capstone_waller.py
 ## AI Disclosure
 
 [Describe the assistance you received from ChatGPT,
-including Python code, Linux commands, data cleaning,
-chart generation, report feedback, and video preparation.] 
+including Python code, data cleaning,
+chart orginization.] 
